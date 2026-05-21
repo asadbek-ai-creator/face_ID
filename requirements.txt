@@ -1,0 +1,10 @@
+opencv-python
+opencv-contrib-python
+Pillow
+h5py
+imutils
+mtcnn
+keras==2.13.1
+tensorflow==2.13.0
+keras-preprocessing
+numpy
